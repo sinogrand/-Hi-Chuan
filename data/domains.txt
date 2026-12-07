@@ -104,7 +104,6 @@ ct.877774.xyz#电信QMS · BestCF
 ct.cloudflare.byoip.top#电信Byoip · BestCF
 cu.877774.xyz#联通QMS · BestCF
 cu.cloudflare.byoip.top#联通Byoip · BestCF
-cmcc.877774.xyz#移动QMS · BestCF
 cm.cloudflare.byoip.top#移动Byoip · BestCF
 ubuntu.com.cn#中国乌班图 · BestCF亚洲
 www.nestle.com.cn#中国雀巢 · BestCF亚洲
