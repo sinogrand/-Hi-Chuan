@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-11 13:58 CST",
+  "generated_at": "2026-12-12 07:44 CST",
   "top": {
-    "count": 20,
+    "count": 11,
     "file": "data/top.txt"
   },
-  "total": 1076,
+  "total": 1132,
   "v6_total": 30,
-  "domains_total": 869,
-  "domains_screened": 20,
+  "domains_total": 870,
+  "domains_screened": 19,
   "groups": {
     "best": {
       "name": "高速优选",
-      "count": 36,
+      "count": 11,
       "file": "data/best.txt",
       "note": "实测源里下载最快的一批，条数少、质量优先"
     },
     "full": {
       "name": "全部可用",
-      "count": 381,
+      "count": 389,
       "file": "data/full.txt",
       "note": "实测源全量池，条数多，自己再筛"
     },
@@ -29,112 +29,111 @@
     },
     "extra": {
       "name": "全国补充",
-      "count": 393,
+      "count": 391,
       "file": "data/extra.txt",
       "note": "微测 / CFYes / 麒麟 / CM / 辣椒 / 洛璃 / Mia 等源合并去重，全国口径，非单地区专测"
     },
     "sw": {
       "name": "三网专区",
-      "count": 82,
+      "count": 84,
       "file": "data/sw.txt",
       "note": "无地区标注、但带运营商实测的条目（CFYes / 麒麟 / vvHan 等），破例收录：只有运营商口径、没有地区"
     },
     "all": {
       "name": "合并总表",
-      "count": 1076,
+      "count": 1132,
       "file": "data/all.txt",
       "note": "以上各组合并去重，一份拿全"
     },
     "domains": {
       "name": "优选域名",
-      "count": 869,
+      "count": 870,
       "file": "data/domains.txt",
-      "note": "6 个域名源聚合去重，本轮解析筛除 20 个"
+      "note": "6 个域名源聚合去重，本轮解析筛除 19 个"
     }
   },
   "regions": {
-    "US": 333,
-    "JP": 111,
-    "SW": 82,
-    "SG": 74,
-    "HK": 53,
-    "KR": 40,
-    "DE": 36,
-    "NL": 20,
-    "TW": 15,
+    "US": 332,
+    "JP": 119,
+    "SW": 84,
+    "SG": 81,
+    "HK": 65,
+    "DE": 46,
+    "KR": 45,
+    "TW": 19,
+    "NL": 14,
+    "GB": 13,
+    "FI": 12,
+    "RU": 12,
+    "AU": 11,
+    "FR": 11,
     "PL": 11,
-    "CA": 11,
+    "CH": 11,
     "LV": 11,
-    "SE": 11,
-    "IN": 10,
+    "IN": 11,
     "AE": 10,
-    "AU": 10,
-    "RU": 10,
-    "CZ": 10,
-    "FR": 10,
-    "DK": 10,
-    "RO": 10,
-    "AT": 10,
-    "FI": 10,
-    "CH": 10,
-    "EE": 10,
     "LT": 10,
-    "GB": 10,
+    "AT": 10,
+    "CZ": 10,
+    "EE": 10,
+    "DK": 10,
+    "SE": 10,
+    "CA": 10,
     "BG": 10,
-    "KZ": 10,
-    "TR": 10,
     "IT": 10,
     "ES": 10,
-    "MY": 6,
+    "TR": 10,
+    "RO": 10,
+    "KZ": 10,
+    "MY": 9,
     "MD": 6,
     "DO": 6,
+    "CN": 5,
     "ID": 5,
-    "TH": 5,
-    "CN": 4,
-    "IE": 4,
+    "CY": 5,
+    "RS": 4,
     "MX": 4,
-    "IS": 3,
-    "IL": 3,
+    "IS": 4,
+    "TH": 4,
+    "IE": 3,
     "GE": 3,
-    "RS": 3,
     "CL": 3,
-    "CY": 3,
     "BR": 2,
-    "UA": 2,
+    "VN": 2,
     "NO": 2,
+    "IL": 2,
     "SA": 2,
+    "HU": 2,
+    "UA": 2,
     "BY": 2,
     "NZ": 1,
-    "HU": 1,
-    "PH": 1,
-    "BE": 1,
     "AM": 1,
+    "PH": 1,
     "AZ": 1,
-    "AL": 1,
     "EG": 1,
     "AR": 1,
-    "IR": 1
+    "AL": 1
   },
   "sources": [
     {
       "name": "实测源 · 高速优选",
       "url": "https://ips.gaoji.uk/best_ips.txt",
       "ok": true,
-      "lines_in": 36,
-      "lines_used": 36,
+      "lines_in": 11,
+      "lines_used": 11,
       "note": "svip-s/cloudflare_ip，单地区运营商网络实测，源站整点更新",
       "cadence": "整点更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "实测源 · 全部可用",
       "url": "https://ips.gaoji.uk/full_ips.txt",
       "ok": true,
-      "lines_in": 391,
-      "lines_used": 381,
+      "lines_in": 399,
+      "lines_used": 389,
       "note": "同上，全量可用池",
       "cadence": "整点更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "美日精选（静态整理）",
@@ -154,7 +153,7 @@
       "lines_used": 15,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "半小时更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "CFYes 优选",
@@ -164,7 +163,7 @@
       "lines_used": 15,
       "note": "全国源补充；2 条无地区标注已剔除；另 15 条无地区但带运营商实测，收进三网专区",
       "cadence": "半小时更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "麒麟优选",
@@ -174,7 +173,7 @@
       "lines_used": 30,
       "note": "全国源补充；12 条无地区标注已剔除；另 30 条无地区但带运营商实测，收进三网专区",
       "cadence": "约 10 分钟",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "CM 优选",
@@ -184,7 +183,7 @@
       "lines_used": 32,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "半小时更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "CM 优选 2",
@@ -194,7 +193,7 @@
       "lines_used": 14,
       "note": "全国源补充；3 条无地区标注已剔除；另 14 条无地区但带运营商实测，收进三网专区；源文件另混有网页代码，相关行已剔除",
       "cadence": "半小时更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "辣椒优选",
@@ -204,7 +203,7 @@
       "lines_used": 129,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "半小时更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "洛璃优选",
@@ -214,17 +213,17 @@
       "lines_used": 31,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "半小时更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "Mia 优选",
       "url": "https://bestcf.tools12345.com/xinyitang3/ipv4.txt",
       "ok": true,
-      "lines_in": 27,
-      "lines_used": 25,
+      "lines_in": 21,
+      "lines_used": 19,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "半小时更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "天诚优选",
@@ -234,7 +233,7 @@
       "lines_used": 70,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "一天三次",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "天诚优选 2",
@@ -244,7 +243,7 @@
       "lines_used": 63,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "一天三次",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "vvHan 优选",
@@ -254,7 +253,7 @@
       "lines_used": 30,
       "note": "全国源补充；2 条无地区标注已剔除；另 30 条无地区但带运营商实测，收进三网专区",
       "cadence": "半小时更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "NiREvil 优选",
@@ -264,7 +263,7 @@
       "lines_used": 35,
       "note": "全国源补充；2 条无地区标注已剔除",
       "cadence": "每日更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "CFYes IPv6",
@@ -274,7 +273,7 @@
       "lines_used": 15,
       "note": "IPv6 源，源不带地区标注",
       "cadence": "半小时更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "vvHan IPv6",
@@ -284,7 +283,7 @@
       "lines_used": 10,
       "note": "IPv6 源，源不带地区标注",
       "cadence": "半小时更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "NiREvil IPv6",
@@ -294,7 +293,7 @@
       "lines_used": 5,
       "note": "IPv6 源，源不带地区标注",
       "cadence": "每日更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "优选域名（svip-s）",
@@ -304,7 +303,7 @@
       "lines_used": 36,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "整点更新",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "优选域名（BestCF 全量）",
@@ -314,7 +313,7 @@
       "lines_used": 78,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "优选域名（BestCF 亚洲）",
@@ -324,7 +323,7 @@
       "lines_used": 83,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "优选域名（cf-nodes）",
@@ -334,7 +333,7 @@
       "lines_used": 60,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 仓库维护",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "优选域名（cmliu 官方）",
@@ -344,7 +343,7 @@
       "lines_used": 426,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 投稿合并",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     },
     {
       "name": "优选域名（BestCF 高访问量）",
@@ -354,7 +353,7 @@
       "lines_used": 305,
       "note": "优选域名源，与其他域名源合并去重",
       "cadence": "不定期 · 随源站",
-      "fetched_at": "13:58"
+      "fetched_at": "07:44"
     }
   ]
 }
